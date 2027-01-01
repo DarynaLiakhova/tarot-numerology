@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Арканы по месяцам</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap">
+<style>
+:root{--nt:#17111b;--cu:#e9b894;--cd:#c98a63;--tx:#efe2dc}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:62px}
+body{color-scheme:dark;margin:0;background:var(--nt);color:var(--tx);font:17px/1.68 Literata,Georgia,serif;overflow-x:clip}
+h1,h2,h3,h4,.num{font-family:Cormorant,Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--cu);outline-offset:3px}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}
+.ic{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round;overflow:visible}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<style>
+.top{position:relative;overflow:hidden;padding-block:38px 34px;background:radial-gradient(60% 70% at 12% 20%,#561630 0,#56163000 100%),radial-gradient(60% 80% at 95% 40%,#16443a 0,#16443a00 100%),var(--nt)}
+.top .w{position:relative}.whl{position:absolute;width:820px;right:-250px;top:-190px;opacity:.2}
+.hero{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:clamp(22px,5vw,60px);align-items:center}
+.card{width:100%;display:block;filter:drop-shadow(0 18px 30px #0009)}
+h1{font-size:clamp(44px,8vw,84px);line-height:.95;color:var(--cu);overflow-wrap:anywhere}
+.hero p{margin:12px 0 22px;color:#d3b3ad}
+.mon{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 14px}
+.mon a{display:flex;align-items:center;gap:12px;color:var(--tx);text-decoration:none;min-height:58px;line-height:1.25}
+.mon .ic{width:38px;height:38px;flex:none;color:var(--cd)}.mon small{display:block;color:#c29f98;font-size:14px}.mon a:hover,.mon a:hover .ic{color:var(--cu)}
+.pick{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:8px;margin-top:36px}
+.pick button{background:linear-gradient(150deg,#4a1228,#15101a 55%,#143a31);border:1px solid #9a6a50;border-radius:5px;min-height:70px;padding:0}.pick small{display:none}
+.pick .num{font-size:30px;color:var(--cu)}.pick button:hover{border-color:var(--cu);background:linear-gradient(150deg,#7a2340,#2a1822 50%,#1f5a4b)}
+.pick button[aria-pressed=true]{background:linear-gradient(160deg,#f0c8a6,#bd7c55);border-color:#f0c8a6}.pick button[aria-pressed=true] .num{color:#2a0f1a;font-weight:600}
+.calc{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:end;margin-top:24px}
+.calc label{font-size:14px;color:#d3b3ad;display:grid;gap:4px}
+.calc input{background:#0e0a11cc;border:1px solid #7d5240;border-radius:5px;min-height:44px;padding:6px 12px;font-size:16px}
+#cy{width:96px}#cr{display:flex;flex-wrap:wrap;gap:8px}#cr button,.cp{background:none;border:1px solid currentColor;border-radius:5px;min-height:44px;padding:6px 16px;color:var(--cu);font-size:15px}#cr button:hover,.cp:hover{background:#c98a6333}
+.calc p{margin:0;font-size:14px;color:#c29f98;flex:1 1 280px;line-height:1.45}
+@media(max-width:760px){.top{padding-top:22px}.hero{grid-template-columns:minmax(0,118px) minmax(0,1fr)}h1{font-size:clamp(28px,8.4vw,52px)}.hero p{font-size:15px;line-height:1.45;margin-bottom:0}.mon{grid-column:1/-1}.pick{margin-top:24px;gap:6px}.pick button{min-height:54px}.pick .num{font-size:25px}}
+@media(min-width:761px){.card{grid-row:1/3}.hd{align-self:end}.mon{align-self:start}}
+@media(max-width:520px){.mon{grid-template-columns:repeat(2,minmax(0,1fr))}.mon a{font-size:16px;gap:9px}.mon .ic{width:32px;height:32px}.pick{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<header class="top"><svg class="whl" viewBox="0 0 600 600" aria-hidden="true"><g fill="none" stroke="#c98a63"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="276"/><circle cx="300" cy="300" r="200"/><circle cx="300" cy="300" r="120"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(0 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(30 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(60 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(90 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(120 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(150 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(180 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(210 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(240 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(270 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(300 300 300)"/><path d="M300 24V100M300 180V100L330 180M300 100L270 180M289 60h22" transform="rotate(330 300 300)"/></g></svg><div class="w"><div class="hero"><svg class="card" viewBox="0 0 250 400" role="img" aria-label="Карта выбранного аркана"><defs><linearGradient id="nt" x2="0" y2="1"><stop stop-color="#0b1a18"/><stop offset=".6" stop-color="#1f4a40"/><stop offset="1" stop-color="#3c6252"/></linearGradient><linearGradient id="vl"><stop stop-color="#2c0a19"/><stop offset=".35" stop-color="#7a2340"/><stop offset=".55" stop-color="#4a1228"/><stop offset=".8" stop-color="#8b2c49"/><stop offset="1" stop-color="#330c1d"/></linearGradient><radialGradient id="mo"><stop stop-color="#f6e3c8"/><stop offset=".5" stop-color="#dba479"/><stop offset="1" stop-color="#b06f4a"/></radialGradient><radialGradient id="gl"><stop stop-color="#e9a877" stop-opacity=".55"/><stop offset="1" stop-color="#e9a877" stop-opacity="0"/></radialGradient><clipPath id="ar"><path d="M24 326V122a101 101 0 0 1 202 0v204z"/></clipPath></defs>
+<rect width="250" height="400" rx="12" fill="#120d16"/><rect x="5" y="5" width="240" height="390" rx="9" fill="none" stroke="#c98a63" stroke-width="2"/><rect x="11" y="11" width="228" height="378" rx="6" fill="none" stroke="#7d5240"/>
+<g clip-path="url(#ar)"><path d="M24 20h202v310H24z" fill="url(#nt)"/><circle cx="125" cy="158" r="110" fill="url(#gl)"/><path d="M24 262q42-34 92-14t110-16v98H24z" fill="#143029"/><path d="M24 290q60-26 112-6t90-10v60H24z" fill="#0b1c18"/><g fill="none" stroke="#7fae98" stroke-width="1.6"><path d="M92 330q4-40-8-72M88 290q-14-4-16-18M91 304q14-4 17-18M158 330q-6-44 8-80M161 290q14-4 16-16M159 304q-14-4-18-16"/></g><g fill="#d9a9ae"><path d="M84 258q-10-12 0-24 10 12 0 24zM72 272q-12-4-10-16 12 4 10 16zM108 286q4-12 15-11-4 12-15 11zM166 250q-10-12 0-24 10 12 0 24zM177 274q2-13 14-13-2 13-14 13zM141 288q-13-3-12-14 13 3 12 14z"/></g>
+<path d="M24 20h62q2 84-22 150-12 30-18 156H24z" fill="url(#vl)"/><path d="M226 20h-62q-2 84 22 150 12 30 18 156h22z" fill="url(#vl)"/><path d="M86 20q2 84-22 150M164 20q-2 84 22 150M44 172q12 6 20-2M206 172q-12 6-20-2" fill="none" stroke="#c98a63" stroke-width="2.5"/></g>
+<path d="M24 326V122a101 101 0 0 1 202 0v204z" fill="none" stroke="#c98a63" stroke-width="1.5"/><g id="rays" fill="none" stroke="#e9b894" stroke-width="1.3"></g><circle cx="125" cy="158" r="50" fill="#120d16" stroke="#e9b894" stroke-width="1.3"/><circle cx="125" cy="158" r="44" fill="url(#mo)"/><text id="cn" x="125" y="171" text-anchor="middle" font-size="38" font-weight="600" font-family="Cormorant,Georgia,serif" fill="#2a0f1a"></text><text id="ct" x="125" y="365" text-anchor="middle" font-size="25" font-weight="500" font-family="Cormorant,Georgia,serif" fill="#e9b894"></text></svg><div class="hd"><h1 id="name">Арканы по месяцам</h1><p>Год в двенадцати сферах. Выбери, куда заглянуть.</p></div><nav class="mon" id="mon" aria-label="Месяцы"></nav></div>
+<div class="pick" id="pick" role="group" aria-label="Выбор аркана"></div>
+<div class="calc"><label for="cd">Дата рождения<input type="date" id="cd"></label><label for="cy">Год<input type="number" id="cy" min="1900" max="2100"></label><div id="cr" aria-live="polite"></div><p>Формула из канала: сумма цифр даты рождения, затем плюс сумма цифр года. Всё, что больше 22, уменьшаем на 22.</p></div></div></header>
+<style>
+.bar{position:sticky;top:0;z-index:2;background:linear-gradient(90deg,#330c1f,#120d16 45%,#0d2a24);border-block:1px solid #7d5240}
+.bar .w{display:flex;gap:10px;align-items:center;padding-block:4px}
+.scroll{overflow-x:auto;display:flex;flex:1;scrollbar-width:none;position:relative}
+.scroll a{flex:none;color:#c9aca5;text-decoration:none;padding:10px 12px;font-size:15px}.scroll a.on{color:var(--cu);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
+.cp{flex:none}
+main section{--g:max(16px,4vw,calc(50% - 515px));display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:16px 52px;padding:76px var(--g) 84px}
+.k0{--pg:#ead6d1;--ik:#2b0f1a;--hr:#2f6a57;--h3:#5e1a31;background:radial-gradient(520px 480px at 6% 200px,#b0623f99 0,#b0623f00 100%),radial-gradient(70% 900px at 100% 30%,#1c5a4c 0,#1c5a4c00 100%),linear-gradient(100deg,#5a1733 0,#3c1027 34%,#1a1a1f 68%,#0f2b25 100%)}
+.k1{--pg:#d6dfd3;--ik:#10261f;--hr:#9a3a52;--h3:#17483b;background:radial-gradient(520px 480px at 6% 200px,#c98a6388 0,#c98a6300 100%),radial-gradient(70% 900px at 100% 40%,#701d3d 0,#701d3d00 100%),linear-gradient(100deg,#17493d 0,#12302a 34%,#1d131d 68%,#3d1026 100%)}
+.k2{--pg:#231a28;--ik:#f0e2da;--hr:#c98a63;--h3:#e9b894;background:radial-gradient(1.5px 1.5px at 30px 40px,#e9b894 99%,#0000) 0 0/260px 260px,radial-gradient(1px 1px at 130px 110px,#e9b894 99%,#0000) 0 0/260px 260px,radial-gradient(1.5px 1.5px at 210px 190px,#c98a63 99%,#0000) 0 0/260px 260px,radial-gradient(60% 700px at 0 0,#651a38 0,#651a3800 100%),radial-gradient(60% 800px at 100% 100%,#6b1c3a 0,#6b1c3a00 100%),radial-gradient(60% 900px at 100% 0,#1b5a4c 0,#1b5a4c00 100%),radial-gradient(60% 800px at 0 100%,#184c40 0,#184c4000 100%),#15101a}
+.in{position:sticky;top:96px}.in .ic{width:132px;height:132px;display:block;color:var(--cu);stroke-width:.9;margin-bottom:22px}
+.in small{font-size:16px;color:#dcbab2}.in h2{font-size:44px;color:var(--cu);margin-top:2px}#m5 h2,#m9 h2,#m11 h2{font-size:36px}.in p{margin:10px 0 20px;font-size:15px;line-height:1.5;color:#e6d2cb}
+.pl{border-top:5px solid;border-image:linear-gradient(90deg,#8b2c49,#c98a63 38%,#f0c8a6 50%,#c98a63 62%,#2f6a57) 1;background:var(--pg);color:var(--ik);border-radius:3px;padding:clamp(24px,4vw,46px) clamp(18px,5vw,58px) clamp(18px,3vw,34px);margin-bottom:22px;box-shadow:0 14px 34px #0006;outline:1px solid color-mix(in srgb,var(--hr) 55%,transparent);outline-offset:-9px}
+h3{color:var(--h3);font-size:clamp(28px,4vw,38px);margin-bottom:22px;text-wrap:balance}
+h4{font-size:26px;font-weight:600;line-height:1.2;margin:44px 0 12px;text-wrap:balance}h4::before{content:"";display:block;width:100%;height:11px;margin-bottom:24px;background:linear-gradient(var(--hr),var(--hr)) 0 50%/calc(50% - 16px) 1px no-repeat,linear-gradient(var(--hr),var(--hr)) 100% 50%/calc(50% - 16px) 1px no-repeat,conic-gradient(from 45deg at 50% 50%,var(--hr) 0 100%) 50%/5px 5px no-repeat}
+.pl>h4:first-child,h3+h4{margin-top:0}.pl>h4:first-child::before,h3+h4::before{display:none}
+.pl p{margin:0 0 15px}.pl ul{margin:0 0 18px;padding-left:20px}.pl li{margin-bottom:6px}.pl li::marker{content:"✦  ";color:var(--hr);font-size:11px}
+.pl .key{font:italic 500 25px/1.32 Cormorant,Georgia,serif;text-align:center;text-wrap:balance;padding:18px 4%;margin:14px 0}
+details.pl{border:0;background:none;color:#ecd8d0;box-shadow:none;outline:0;padding:0 4px;margin-bottom:12px}summary{cursor:pointer;min-height:44px;padding-block:8px;color:var(--cu)}
+.miss{border:1px dashed var(--hr);padding:14px 18px}
+@media(max-width:860px){main section{grid-template-columns:minmax(0,1fr);padding:44px max(10px,3vw) 50px}.in{position:static;display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:18px;padding-inline:8px}.in .ic{width:84px;height:84px;grid-row:1/4;margin:0}.in h2{font-size:38px}.in p{margin-bottom:12px}.in .cp{grid-column:1/-1;justify-self:start;margin-top:12px}}
+#load{padding:60px max(16px,4vw)}
+</style>
+<style>
+.yr{background:radial-gradient(50% 600px at 0 20%,#5a173399 0,#5a173300 100%),radial-gradient(50% 700px at 100% 60%,#16443a 0,#16443a00 100%),#15101a;border-top:1px solid #7d5240;padding-block:14px}
+.yr summary{list-style:none;display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;justify-content:space-between;padding-block:12px;color:var(--cu)}.yr summary::-webkit-details-marker{display:none}.yr h2{font-size:clamp(28px,4.4vw,42px)}
+.yr summary small{font-size:16px;color:#d3b3ad}
+.more{border:1px solid;border-radius:5px;padding:9px 18px;font-size:16px}.more::after{content:"Подробнее ↓"}[open] .more::after{content:"Свернуть ↑"}.yr summary:hover .more{background:#c98a6333}.ys{padding-bottom:40px}
+.yh{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between;margin:10px 0 28px}.yh p{margin:0;flex:1 1 300px;color:#d3b3ad}
+.ys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ys article{background:#e8d6d0;color:#2b0f1a;border-radius:3px;padding:26px 28px 20px;outline:1px solid #2f6a5788;outline-offset:-8px}.ys article:nth-child(4n+2),.ys article:nth-child(4n+3){background:#d6dfd3;color:#10261f;outline-color:#9a3a5288}
+.ys header{display:flex;gap:16px;align-items:center;margin-bottom:14px}.ys .num{flex:none;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-size:30px;font-weight:600;background:radial-gradient(#f6e3c8,#dba479 55%,#b06f4a);color:#2a0f1a}
+.ys h3{font-size:30px;margin:0;color:inherit}.ys small{font-size:14px}.ys p{margin:0 0 10px;font-size:16px;line-height:1.55}.ys button{background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-size:15px}
+@media(max-width:760px){.ys{grid-template-columns:minmax(0,1fr)}.ys article,.ys article:nth-child(4n+3){background:#e8d6d0;color:#2b0f1a}.ys article:nth-child(even){background:#d6dfd3;color:#10261f}.ys article{padding:22px 20px 14px}}
+</style>
+<section class="yr" id="yr" hidden><details class="w" id="yd"><summary><div><h2 id="yt"></h2><small id="yb"></small></div><span class="more"></span></summary><div class="yh"><p>К аркану года прибавляем номер месяца. Всё, что больше 22, уменьшаем на 22.</p><button class="cp" id="yc">Скопировать год</button></div><div class="ys" id="ys"></div></details></section>
+<div class="bar"><div class="w"><nav class="scroll" id="row" aria-label="Быстрый переход"></nav><button class="cp" id="all">Скопировать всё</button></div></div>
+<style>
+#up{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:3;min-height:50px;padding:8px 18px;border-radius:26px;border:1px solid #f0c8a6;background:linear-gradient(150deg,#f0c8a6,#bd7c55);color:#2a0f1a;font-size:16px;font-weight:600;box-shadow:0 8px 22px #000a}#up:hover{filter:brightness(1.08)}#up[hidden]{display:none}
+</style><button id="up" hidden>↑ Наверх</button>
+<main id="main"><p id="load">Загружаю тексты…</p></main>
+<script>{
+const N=['Маг','Жрица','Императрица','Император','Иерофант','Влюблённые','Колесница','Справедливость','Отшельник','Колесо Фортуны','Сила','Повешенный','Смерть','Умеренность','Дьявол','Башня','Звезда','Луна','Солнце','Суд','Мир','Шут'];
+const R=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI','XVII','XVIII','XIX','XX','XXI','0'];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let months=[],cur=0,data=null,ob=null;const cache={};
+let K=null;
+async function unlock(){let k=(location.hash.match(/^#k=([\w-]+)/)||[])[1];if(k)history.replaceState(null,'',location.pathname);try{if(k)localStorage.setItem('arkan-key',k);else k=localStorage.getItem('arkan-key')}catch{}
+ if(!k)return false;try{const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));K=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);return true}catch{return false}}
+const get=f=>cache[f]??=fetch('data/'+f+'.bin').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},K,b.slice(12))).then(b=>JSON.parse(new TextDecoder().decode(b))).catch(e=>{delete cache[f];throw e});
+const I=[
+'<circle cx="32" cy="32" r="27"/><circle cx="32" cy="15" r="5"/><path d="M32 20v19M10 26l22 1 22-1M32 39L19 56M32 39l13 17M27 25q5 7 0 14M37 25q-5 7 0 14"/>',
+'<ellipse cx="25" cy="47" rx="17" ry="6"/><path d="M8 47v7q0 6 17 6t17-6v-7M8 39v8M42 39v8"/><ellipse cx="25" cy="39" rx="17" ry="6"/><circle cx="43" cy="19" r="14"/><circle cx="43" cy="19" r="10"/><path d="M43 12l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>',
+'<path d="M6 36q26-25 52 0q-26 23-52 0z"/><circle cx="32" cy="35" r="9"/><circle cx="32" cy="35" r="3"/><path d="M32 4v12M17 8l4 11M47 8l-4 11M6 17l8 9M58 17l-8 9M22 54l-3 6M32 56v6M42 54l3 6"/>',
+'<ellipse cx="32" cy="23" rx="16" ry="19"/><ellipse cx="32" cy="23" rx="12" ry="15"/><path d="M29 42l-1 17q4 4 8 0l-1-17M24 24l10-11M26 31l14-15M32 4l-3-3h6z"/>',
+'<path d="M32 58Q6 41 8 29q2-10 12-10 8 0 12 8 4-8 12-8 10 0 12 10 2 12-24 29z"/><path d="M32 21q-9-7-3-14 1 4 4 1 1-4-1-7 9 5 7 12-1 5-7 8zM17 30q2 9 11 15"/>',
+'<path d="M10 40h44q-3 18-22 18T10 40zM24 58l-4 4h24l-4-4M15 46q8 4 17 0t17 0"/><path d="M32 4q10 13 10 20a10 10 0 0 1-20 0q0-7 10-20zM27 25q1 5 5 5M8 24l2 4 4 2-4 2-2 4M56 24l-2 4-4 2 4 2 2 4"/>',
+'<circle cx="23" cy="36" r="17"/><circle cx="23" cy="36" r="13"/><path d="M37 21a17 17 0 1 1-4 29M39 25a13 13 0 1 1-4 22"/><path d="M32 4l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',
+'<path d="M8 18q12-7 24 0 12-7 24 0 2 28-12 33-8 2-12-7-4 9-12 7Q6 46 8 18z"/><path d="M15 29q6-6 12 0-6 5-12 0zM37 29q6-6 12 0-6 5-12 0zM8 20Q0 34 5 52M56 20q8 14 3 32M32 18v-9M26 10l6-7 6 7"/>',
+'<path d="M32 26Q20 17 5 21v34q15-4 27 5 12-9 27-5V21q-15-4-27 5zM32 26v34M11 29q9-1 15 3M11 37q9-1 15 3M11 45q9-1 15 3M53 29q-9-1-15 3M53 37q-9-1-15 3M53 45q-9-1-15 3M32 2l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>',
+'<path d="M10 48L5 20l14 13L32 10l13 23 14-13-5 28zM10 48v9h44v-9M10 52h44"/><circle cx="32" cy="7" r="3"/><circle cx="5" cy="17" r="3"/><circle cx="59" cy="17" r="3"/><path d="M32 34l4 5-4 5-4-5zM19 39v4M45 39v4"/>',
+'<path d="M32 13l5 14 14 5-14 5-5 14-5-14-14-5 14-5zM32 13v38M13 32h38M32 1v7M32 56v7M1 32h7M56 32h7M10 10l6 6M54 10l-6 6M10 54l6-6M54 54l-6-6"/><circle cx="32" cy="32" r="24" stroke-dasharray="2 5"/>',
+'<circle cx="32" cy="15" r="12"/><circle cx="32" cy="15" r="7"/><path d="M30 27v33h4V27M34 42h11v6h-5v5h5v6H34M25 30h14M32 11l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>'];
+const ic=i=>`<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${I[i]}</svg>`;
+$('rays').innerHTML=Array.from({length:12},(_,i)=>`<path d="M125 ${i%2?72:60}L130 104H120zM116 102q3-18-3-30" transform="rotate(${i*30} 125 158)"/>`).join('');
+$('pick').innerHTML=N.map((n,i)=>`<button data-k="${i+1}" title="${n}" aria-label="${i+1}, ${n}"><span class="num">${i+1}</span><small>${n.replace(' Фортуны','')}</small></button>`).join('');
+const html=b=>{let o='',ul=0;for(const [t,x,y] of b){const li=t=='li'||t=='lt';if(li&&!ul){o+='<ul>';ul=1}if(!li&&ul){o+='</ul>';ul=0}
+ if(t=='li')o+=`<li>${esc(x)}</li>`;else if(t=='lt')o+=`<li><b>${esc(x)}.</b> ${esc(y)}</li>`;
+ else if(t=='h')o+=`<h4><span>${esc(nice(x))}</span></h4>`;else if(t=='key')o+=`<p class="key">${esc(x)}</p>`;
+ else if(t=='kv'){const i=x.indexOf(':');o+=`<p><b>${esc(x.slice(0,i+1))}</b>${esc(x.slice(i+1))}</p>`}else o+=`<p>${esc(x)}</p>`}return o+(ul?'</ul>':'')};
+const NM=new Set('шут шута маг мага жрица жрицы императрица императрицы император императора иерофант иерофанта влюблённые влюблённых колесница колесницы справедливость справедливости отшельник отшельника колесо колеса фортуны сила силы повешенный повешенного смерть смерти умеренность умеренности дьявол дьявола башня башни звезда звезды луна луны солнце солнца суд суда мир мира'.split(' '));
+function nice(x){if(x!==x.toUpperCase()||!/[А-ЯЁ]{3}/.test(x))return x;let s=x.toLowerCase().replace(/[а-яё]+/g,w=>NM.has(w)?w[0].toUpperCase()+w.slice(1):w);s=s.replace(/«([а-яё])/g,(m,c)=>'«'+c.toUpperCase());return s[0].toUpperCase()+s.slice(1)}
+const plates=p=>`<div class="pl">${p.t?`<h3>${esc(nice(p.t))}</h3>`:''}${html(p.b)}</div>`;
+const plain=b=>b.map(([t,x,y])=>t=='li'?'• '+x:t=='lt'?`• ${x}. ${y}`:t=='h'?'\n'+nice(x):x).join('\n');
+const miss=(k,i)=>k==7&&i==8?'В канале текст Колесницы за сентябрь обрывается здесь. У остальных арканов дальше идут ложное просветление, фанатизм, главный экзамен, большой масштаб, высшая философия и главный закон. В экспорте этих частей для Колесницы нет.':'';
+const secText=i=>`${months[i].m}. ${months[i].s}\n\n`+data[i].map(p=>(p.t?nice(p.t)+'\n\n':'')+plain(p.b).trim()).join('\n\n')+(miss(cur,i)?'\n\n['+miss(cur,i)+']':'');
+async function copy(btn,t){const o=btn.dataset.o??=btn.textContent;try{await navigator.clipboard.writeText(t);btn.textContent='Скопировано'}catch{btn.textContent='Не получилось'}setTimeout(()=>btn.textContent=o,1800)}
+async function open(k,scroll){
+ cur=k;const n=N[k-1];$('name').textContent=n;$('cn').textContent=R[k-1];$('cn').setAttribute('font-size',R[k-1].length>4?27:R[k-1].length>3?32:40);$('ct').textContent=n;
+ document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k==k));
+ try{localStorage.setItem('arkan',k)}catch{}
+ let d;try{[months,d]=await Promise.all([get('months'),get(k)])}catch{if(cur==k)$('main').innerHTML='<p id="load">Тексты не загрузились. Обнови страницу.</p>';return}
+ if(cur!=k)return;data=d;
+ $('mon').innerHTML=months.map((m,i)=>`<a href="#m${i+1}" data-i="${i+1}">${ic(i)}<span>${m.s}<small>${m.m}</small></span></a>`).join('');
+ $('row').innerHTML=months.map((m,i)=>`<a class="c${i+1}" href="#m${i+1}" data-i="${i+1}">${m.s}</a>`).join('');
+ $('main').innerHTML=months.map((m,i)=>`<section id="m${i+1}" class="k${i%3}"><div class="side"><div class="in">${ic(i)}<small>${m.m}</small><h2>${m.s}</h2><p>${m.d}</p><button class="cp" data-c="${i}">Скопировать месяц</button></div></div><div class="txt">${m.i.length?`<details class="pl"><summary>Вступление к месяцу</summary>${html(m.i)}</details>`:''}${data[i].map(plates).join('')}${miss(k,i)?`<div class="pl"><p class="miss">${miss(k,i)}</p></div>`:''}</div></section>`).join('');
+ ob?.disconnect();ob=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const r=$('row');for(const a of r.children){const on='m'+a.dataset.i==e.target.id;a.classList.toggle('on',on);if(on)r.scrollLeft=a.offsetLeft-r.clientWidth/2+a.offsetWidth/2}}},{rootMargin:'-25% 0px -70% 0px'});
+ document.querySelectorAll('main section').forEach(s=>ob.observe(s));
+ if(scroll)scrollTo({top:0});
+}
+addEventListener('click',e=>{const a=e.target.closest('a[data-i]');if(a){e.preventDefault();$('m'+a.dataset.i).scrollIntoView();return}
+ const b=e.target.closest('button');if(!b)return;if(b.dataset.k){open(+b.dataset.k,1);year(+b.dataset.k)}else if(b.dataset.r)open(+b.dataset.r,1);else if(b.dataset.c)copy(b,N[cur-1]+'\n'+secText(+b.dataset.c));else if(b.id=='up')scrollTo({top:0});else if(b.id=='yc')copy(b,yt);else if(b.id=='all'&&data)copy(b,cur+'. '+N[cur-1]+'\n\n'+months.map((_,i)=>secText(i)).join('\n\n\n'))});
+new IntersectionObserver(e=>{$('up').hidden=e[0].isIntersecting}).observe(document.querySelector('.top'));
+const sum=s=>[...String(s)].reduce((a,c)=>a+(+c||0),0),red=n=>{while(n>22)n-=22;return n};
+const LB=['','Деньги. ','Тень. ','Что делать. '];let yt='',seq=0,base=0;
+async function year(g){base=g;const me=++seq,y=/^\d{4}$/.test($('cy').value)?$('cy').value:'';let T,M;try{[T,M]=await Promise.all([get('brief'),get('months')])}catch{return}if(me!=seq)return;
+ const L=M.map((m,i)=>({m:m.m,i:i+1,k:red(g+i+1)}));
+ $('yt').textContent=y?`${y} год по месяцам`:'Год по месяцам';$('yb').textContent=`Аркан года ${g}, ${N[g-1]}`;
+ $('ys').innerHTML=L.map(x=>`<article><header><span class="num">${x.k}</span><div><small>${x.m}: ${g} + ${x.i}${g+x.i>22?' − 22':''}</small><h3>${N[x.k-1]}</h3></div></header>${T[x.k-1].map((t,i)=>`<p>${LB[i]?`<b>${LB[i]}</b>`:''}${esc(t)}</p>`).join('')}<button data-r="${x.k}">Читать аркан полностью</button></article>`).join('');
+ yt=`${y?y+' год, а':'А'}ркан года ${g}, ${N[g-1]}\n\n`+L.map(x=>`${x.m}: ${x.k}, ${N[x.k-1]}\n`+T[x.k-1].map((t,i)=>LB[i]+t).join('\n')).join('\n\n');$('yr').hidden=false}
+function calc(go){const d=$('cd').value,y=$('cy').value,ok=/^\d{4}$/.test(y);if(!d){$('cr').innerHTML='';if(base)year(base);return}const a=red(sum(d.replace(/\D/g,'')));let h=`<button data-r="${a}">По рождению: ${a}, ${N[a-1]}</button>`,g=0;
+ if(ok){g=red(a+red(sum(y)));h+=`<button data-k="${g}">На ${y} год: ${g}, ${N[g-1]}</button>`}$('cr').innerHTML=h;if(go&&g){open(g);year(g)}}
+$('cy').value=new Date().getFullYear();$('cd').oninput=$('cy').oninput=()=>calc(1);
+
+const start=s=>{let k=s?.k;if(s?.d)$('cd').value=s.d;if(s?.y)$('cy').value=s.y;calc();try{k||=+localStorage.getItem('arkan')}catch{}k=k>=1&&k<=22?k:1;open(k);year(k)};
+unlock().then(ok=>{if(ok)start();else $('main').innerHTML='<p id="load">Страница закрыта. Открой её по полной ссылке, которую тебе прислали.</p>'});
+}</script></body></html>
