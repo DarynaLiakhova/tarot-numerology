@@ -91,10 +91,11 @@ const R=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','X
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let months=[],cur=0,data=null,ob=null;const cache={};
 let K=null;
+addEventListener('hashchange',()=>{if(/^#k=/.test(location.hash))location.reload()});
 function lock(bad){$('main').innerHTML=`<div id="load"><p>${bad?'Эта ссылка не подошла. Скопируй её целиком, вместе с хвостом после #k=':'Чтобы открыть тексты, нужна полная ссылка с ключом. Вставь её сюда один раз, дальше браузер запомнит.'}</p><form id="kf"><label for="kl">Полная ссылка</label><input id="kl" autocomplete="off" placeholder="https://…/#k=…"><button class="cp">Открыть</button></form></div>`;
- $('kf').onsubmit=e=>{e.preventDefault();const k=($('kl').value.match(/#k=([\w-]+)/)||[])[1]||$('kl').value.trim();location.hash='k='+k;location.reload()}}
-async function unlock(){let k=(location.hash.match(/^#k=([\w-]+)/)||[])[1];if(k)history.replaceState(null,'',location.pathname);try{if(k)localStorage.setItem('arkan-key',k);else k=localStorage.getItem('arkan-key')}catch{}
- if(!k)return false;try{const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));K=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);return true}catch{return false}}
+ $('kf').onsubmit=e=>{e.preventDefault();const k=($('kl').value.match(/#k=([\w-]+)/)||[])[1]||$('kl').value.trim();if(location.hash=='#k='+k)location.reload();else location.hash='k='+k}}
+async function unlock(){let k=(location.hash.match(/^#k=([\w-]+)/)||[])[1];try{if(k)localStorage.setItem('arkan-key',k);else k=localStorage.getItem('arkan-key')}catch{}
+ if(!k)return false;try{const raw=Uint8Array.from(atob(k.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));K=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);history.replaceState(null,'','#k='+k);return true}catch{return false}}
 const get=f=>cache[f]??=fetch('data/'+f+'.bin').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12)},K,b.slice(12))).then(b=>JSON.parse(new TextDecoder().decode(b))).catch(e=>{delete cache[f];throw e});
 const I=[
 '<circle cx="32" cy="32" r="27"/><circle cx="32" cy="15" r="5"/><path d="M32 20v19M10 26l22 1 22-1M32 39L19 56M32 39l13 17M27 25q5 7 0 14M37 25q-5 7 0 14"/>',
