@@ -129,7 +129,7 @@ async function open(k,scroll){
  if(cur!=k)return;data=d;
  $('mon').innerHTML=months.map((m,i)=>`<a href="#m${i+1}" data-i="${i+1}">${ic(i)}<span>${m.s}<small>${m.m}</small></span></a>`).join('');
  $('row').innerHTML=months.map((m,i)=>`<a class="c${i+1}" href="#m${i+1}" data-i="${i+1}">${m.s}</a>`).join('');
- $('main').innerHTML=months.map((m,i)=>`<section id="m${i+1}" class="k${i%3}"><div class="side"><div class="in">${ic(i)}<small>${m.m}</small><h2>${m.s}</h2><p>${m.d}</p><button class="cp" data-c="${i}">Скопировать месяц</button></div></div><div class="txt">${m.i.length?`<details class="pl"><summary>Вступление к месяцу</summary>${html(m.i)}</details>`:''}${data[i].map(plates).join('')}${miss(k,i)?`<div class="pl"><p class="miss">${miss(k,i)}</p></div>`:''}</div></section>`).join('');
+ $('main').innerHTML=months.map((m,i)=>`<section id="m${i+1}" class="k${i%3}"><div class="side"><div class="in">${ic(i)}<small>${m.m}</small><h2>${m.s}</h2><p>${m.d}</p><button class="cp" data-c="${i}">Скопировать месяц</button></div></div><div class="txt">${data[i].map(plates).join('')}${miss(k,i)?`<div class="pl"><p class="miss">${miss(k,i)}</p></div>`:''}</div></section>`).join('');
  ob?.disconnect();ob=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const r=$('row');for(const a of r.children){const on='m'+a.dataset.i==e.target.id;a.classList.toggle('on',on);if(on)r.scrollLeft=a.offsetLeft-r.clientWidth/2+a.offsetWidth/2}}},{rootMargin:'-25% 0px -70% 0px'});
  document.querySelectorAll('main section').forEach(s=>ob.observe(s));
  if(scroll)scrollTo({top:0});
